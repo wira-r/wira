@@ -1,0 +1,185 @@
+media:
+  input: assets
+  output: /assets
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  - gif
+  rename: safe
+content:
+- name: home
+  label: Homepage
+  type: file
+  path: home.json
+  format: json
+  fields:
+  - name: label
+    label: Label
+    type: string
+  - name: location
+    label: Location
+    type: string
+  - name: headline
+    label: Headline
+    type: string
+  - name: accent
+    label: Italic headline line
+    type: string
+  - name: name
+    label: Full name
+    type: string
+  - name: intro
+    label: Introduction
+    type: text
+  - name: disciplines
+    label: Disciplines
+    type: string
+  - name: note
+    label: Note
+    type: string
+  - name: work_title
+    label: Work title
+    type: string
+  - name: work_intro
+    label: Work section description
+    type: string
+- name: about
+  label: About Wira
+  type: file
+  path: about.json
+  format: json
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: tagline
+    label: Tagline
+    type: string
+  - name: statement
+    label: Statement
+    type: string
+  - name: bio
+    label: Biography paragraphs
+    type: text
+    list: true
+  - name: background
+    label: Background
+    type: text
+  - name: practice
+    label: Practice
+    type: text
+  - name: affiliations
+    label: Affiliations
+    type: text
+- name: contact
+  label: Contact
+  type: file
+  path: contact.json
+  format: json
+  fields:
+  - name: headline
+    label: Headline
+    type: text
+  - name: accent
+    label: Italic headline ending
+    type: string
+  - name: intro
+    label: Intro
+    type: text
+  - name: email
+    label: Email
+    type: string
+- name: projects
+  label: Selected work — projects
+  type: file
+  path: projects.json
+  format: json
+  list: true
+  fields:
+  - name: id
+    label: Project link ID (unique; use letters, numbers and hyphens)
+    type: string
+    required: true
+  - name: title
+    label: Project title
+    type: string
+    required: true
+  - name: subtitle
+    label: Subtitle / Thai title
+    type: string
+  - name: cat
+    label: Displayed category
+    type: string
+  - name: tags
+    label: Filter categories
+    type: select
+    options:
+      multiple: true
+      values:
+      - name: design
+        label: Design
+      - name: research
+        label: Research & systems
+      - name: place
+        label: Placemaking
+      - name: communication
+        label: Communication
+  - name: year
+    label: Year / period
+    type: string
+  - name: role
+    label: Role
+    type: string
+  - name: intro
+    label: Short introduction
+    type: text
+  - name: desc
+    label: Context
+    type: text
+  - name: approach
+    label: Approach
+    type: text
+  - name: contribution
+    label: My role / contribution
+    type: text
+  - name: impact
+    label: Results / impact
+    type: text
+  - name: cover
+    label: Cover image
+    type: image
+    required: true
+  - name: contain
+    label: Show entire cover without cropping
+    type: boolean
+  - name: metrics
+    label: Impact figures
+    type: object
+    list: true
+    fields:
+    - name: value
+      label: Figure
+      type: string
+    - name: label
+      label: Label
+      type: string
+  - name: gallery
+    label: Project gallery
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{caption}'
+    fields:
+    - name: image
+      label: Image
+      type: image
+      required: true
+    - name: caption
+      label: Caption / alternative text
+      type: string
+  - name: source
+    label: Original PDF page reference
+    type: string
