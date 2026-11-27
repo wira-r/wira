@@ -1,4 +1,4 @@
-# Wira portfolio — Pages CMS edition
+# Wira 
 
 The original portfolio layout, photographs, project filters, case studies and SVG line arrows are retained. The hosted website now reads editable JSON content. You do not have to edit HTML or CSS to update your portfolio.
 
