@@ -1,0 +1,401 @@
+[
+  {
+    "id": "wornvien",
+    "title": "Wornvien",
+    "subtitle": "วนเวียน",
+    "cat": "Product & service design",
+    "tags": [
+      "design",
+      "research"
+    ],
+    "year": "Founded 2022",
+    "role": "Co-founder · Design & strategy",
+    "intro": "From discarded textiles to new possibilities.",
+    "desc": "A circular textile studio in Charoen Krung transforming fabric scraps and forgotten garments into functional, design-driven pieces through local collaboration.",
+    "approach": "Wornvien operates a decentralised, community-first model, collecting quality fabric scraps and working with home-based makers. Its re-clothing service takes garments through assessment, redesign, remaking and delivery.",
+    "contribution": "I co-founded Wornvien in 2022 after experimenting with discarded material from my family’s custom clothing business. My role combines design, strategy, supply chain coordination, budgeting and relationships with makers.",
+    "impact": "The portfolio describes environmental waste diversion, flexible livelihood opportunities for home-based makers and a working community-driven circular design framework. It does not quantify waste or income.",
+    "metrics": [],
+    "cover": "assets/p28-02.jpg",
+    "gallery": [
+      {
+        "image": "assets/p25-01.jpg",
+        "caption": "Wornvien studio identity"
+      },
+      {
+        "image": "assets/p27-01.jpg",
+        "caption": "Home-based maker working with offcuts"
+      },
+      {
+        "image": "assets/p27-02.jpg",
+        "caption": "Textile composition and material sorting"
+      },
+      {
+        "image": "assets/p27-03.jpg",
+        "caption": "Patchwork process"
+      },
+      {
+        "image": "assets/p26-01.jpg",
+        "caption": "Re-clothing material assessment"
+      },
+      {
+        "image": "assets/p26-03.jpg",
+        "caption": "Garment remaking"
+      },
+      {
+        "image": "assets/p28-01.jpg",
+        "caption": "Upcycled textile in use"
+      }
+    ],
+    "source": "25–28",
+    "contain": false
+  },
+  {
+    "id": "placemaking-festivals",
+    "title": "Placemaking Festivals",
+    "cat": "Placemaking",
+    "tags": [
+      "place",
+      "communication"
+    ],
+    "year": "2023 / 2025",
+    "role": "Collaborative programme · Placemaking Thailand",
+    "intro": "Making neighbourhoods a shared stage for everyday life.",
+    "desc": "The 2023 and 2025 festivals brought together local markets, public film screenings, cultural activities and interactive experiences.",
+    "approach": "In 2023, the programme combined two creative markets at Wat Somanas and Satrichulanak with public film screenings, student and independent films, and a neighbourhood check-in voucher. In 2025, a creative market, Pom Mart local product showcase, screening and interactive games continued the programme.",
+    "contribution": "My work sits within the collaborative festival programme. The portfolio documents its activities and collective results rather than attributing every intervention to one designer.",
+    "impact": "The 2023 markets involved 22 vendors and recorded 327 customers over five market days. The 2025 programme reported more than 350 visitors, 20+ local vendors and eight products in the Pom Mart showcase.",
+    "metrics": [
+      {
+        "value": "22",
+        "label": "Vendors · 2023"
+      },
+      {
+        "value": "20+",
+        "label": "Local vendors · 2025"
+      },
+      {
+        "value": "350+",
+        "label": "Visitors · 2025"
+      }
+    ],
+    "cover": "assets/p07-01.jpg",
+    "gallery": [
+      {
+        "image": "assets/p06-01.jpg",
+        "caption": "Temporary pavilion, 2023"
+      },
+      {
+        "image": "assets/p05-01.jpg",
+        "caption": "Creative market, 2023"
+      },
+      {
+        "image": "assets/p05-06.jpg",
+        "caption": "Public film screening, 2023"
+      },
+      {
+        "image": "assets/p08-05.jpg",
+        "caption": "Creative market, 2025"
+      },
+      {
+        "image": "assets/p09-02.jpg",
+        "caption": "Canal activity, 2025"
+      },
+      {
+        "image": "assets/p09-03.jpg",
+        "caption": "Interactive programme, 2025"
+      },
+      {
+        "image": "assets/p09-07.jpg",
+        "caption": "School courtyard, 2025"
+      }
+    ],
+    "source": "05–09",
+    "subtitle": "",
+    "contain": false
+  },
+  {
+    "id": "biblio-dis-theque",
+    "title": "Biblio-dis-theque",
+    "cat": "Product & service design",
+    "tags": [
+      "design",
+      "place",
+      "research"
+    ],
+    "year": "",
+    "role": "Project owner · Participatory design",
+    "intro": "A mobile library designed with children, not just for them.",
+    "desc": "A mobile library for children that connects reading, creative participation and neighbourhood life.",
+    "approach": "A child-friendly co-design tool invited children to visualize their ideal library using drawings and collages. Their ideas informed the physical design of the mobile library.",
+    "contribution": "I led the project as its owner, recruited a team with shared values, designed the participatory tool and translated children’s ideas into a tangible design with the team.",
+    "impact": "The portfolio documents the completed mobile library in use, alongside outdoor reading and creative activities. No quantified outcome is supplied.",
+    "metrics": [],
+    "cover": "assets/p15-01.jpg",
+    "gallery": [
+      {
+        "image": "assets/p17-01.jpg",
+        "caption": "Children working with the co-design tool"
+      },
+      {
+        "image": "assets/p17-02.jpg",
+        "caption": "Participatory design session"
+      },
+      {
+        "image": "assets/p18-03.jpg",
+        "caption": "Children’s design collage"
+      },
+      {
+        "image": "assets/p19-04.jpg",
+        "caption": "Team translating ideas into design"
+      },
+      {
+        "image": "assets/p20-01.jpg",
+        "caption": "Development sketch"
+      },
+      {
+        "image": "assets/p21-01.jpg",
+        "caption": "Mobile library in use"
+      },
+      {
+        "image": "assets/p22-02.jpg",
+        "caption": "Outdoor creative activity"
+      },
+      {
+        "image": "assets/p22-03.jpg",
+        "caption": "Hands-on reading and making"
+      }
+    ],
+    "source": "15–22",
+    "subtitle": "",
+    "contain": false
+  },
+  {
+    "id": "urban-rise",
+    "title": "Urban(r)ise",
+    "cat": "Research & systems",
+    "tags": [
+      "research",
+      "design",
+      "communication"
+    ],
+    "year": "",
+    "role": "Product owner · System designer",
+    "intro": "Learning to negotiate the future of a city through play.",
+    "desc": "A gamified learning tool introducing participatory budgeting and urban development through simulated city decision-making.",
+    "approach": "Players represent diverse city stakeholders, form alliances, pitch development proposals and navigate voting and budget constraints to secure project approval.",
+    "contribution": "I led the product vision and co-designed system dynamics with a communication designer and knowledge management officer. I developed mechanics, stakeholder scenarios and voting and budgeting loops, and directed production timelines, budget and coordination.",
+    "impact": "The output is a playable learning tool with stakeholder cards, project proposals and simulated budgeting mechanics. No measured learning outcome is supplied.",
+    "metrics": [],
+    "cover": "assets/p29-01.jpg",
+    "contain": true,
+    "gallery": [
+      {
+        "image": "assets/p30-01.jpg",
+        "caption": "Stakeholder and gameplay cards"
+      },
+      {
+        "image": "assets/p30-02.jpg",
+        "caption": "Illustrated development proposal cards"
+      },
+      {
+        "image": "assets/p29-01.jpg",
+        "caption": "Game packaging and components"
+      }
+    ],
+    "source": "29–30",
+    "subtitle": ""
+  },
+  {
+    "id": "nang-loeng-menu",
+    "title": "Nang Loeng Menu",
+    "subtitle": "สำรับนางเลิ้ง",
+    "cat": "Communication design",
+    "tags": [
+      "communication",
+      "design",
+      "research",
+      "place"
+    ],
+    "year": "",
+    "role": "Product owner · Process designer",
+    "intro": "Discovering a neighbourhood through its culinary stories.",
+    "desc": "A print-based placemaking tool supporting local micro-entrepreneurs and heritage food vendors in historic Nang Loeng, Bangkok.",
+    "approach": "Aspiring community researchers were trained in qualitative interviewing and food photography and given stipends to document local stories. These insights became an interactive card deck with QR codes guiding users to featured food vendors.",
+    "contribution": "I designed the participatory field research, managed volunteer and production budgets, co-developed the card deck and map-scanning concept, and led PR execution with cross-functional design teams.",
+    "impact": "The project was intended to promote neighbourhood tourism and bring foot traffic and economic opportunities to local businesses. The portfolio describes these benefits without quantified results.",
+    "metrics": [],
+    "cover": "assets/p24-01.jpg",
+    "gallery": [
+      {
+        "image": "assets/p23-02.jpg",
+        "caption": "Collaborative card deck development"
+      },
+      {
+        "image": "assets/p23-01.jpg",
+        "caption": "Prototyping and testing"
+      },
+      {
+        "image": "assets/p24-01.jpg",
+        "caption": "Nang Loeng Menu product"
+      }
+    ],
+    "source": "23–24",
+    "contain": false
+  },
+  {
+    "id": "place-pulse",
+    "title": "Place Pulse & Placemaking Tools",
+    "cat": "Research & systems",
+    "tags": [
+      "research",
+      "communication",
+      "place"
+    ],
+    "year": "2023–2025",
+    "role": "Tool development · Placemaking Thailand",
+    "intro": "Making place assessment accessible to citizens.",
+    "desc": "A set of locally adapted placemaking principles and tools, including Place Pulse, designed to help people see their neighbourhoods differently.",
+    "approach": "Place Pulse uses six localized dimensions to identify what makes a good place and uncover development opportunities. Related resources include Power of 10, What Makes a Great Place and a practical checklist.",
+    "contribution": "The work translates placemaking concepts into accessible assessment and communication tools suited to the Thai context.",
+    "impact": "The related tools-sharing campaign reported 3,000+ reached, 500+ engaged and 50+ shares on Placemaking Thailand’s Facebook page. These are campaign-level figures, not solely Place Pulse results.",
+    "metrics": [
+      {
+        "value": "6",
+        "label": "Place assessment dimensions"
+      },
+      {
+        "value": "3,000+",
+        "label": "Tools campaign reach"
+      }
+    ],
+    "cover": "assets/p14-02.jpg",
+    "contain": true,
+    "gallery": [
+      {
+        "image": "assets/p14-01.jpg",
+        "caption": "Six localized dimensions"
+      },
+      {
+        "image": "assets/p13-03.jpg",
+        "caption": "What Makes a Great Place"
+      },
+      {
+        "image": "assets/p13-04.jpg",
+        "caption": "Power of 10+"
+      },
+      {
+        "image": "assets/p13-01.jpg",
+        "caption": "Great Place checklist"
+      },
+      {
+        "image": "assets/p13-02.jpg",
+        "caption": "Great Place checklist"
+      }
+    ],
+    "source": "13–14",
+    "subtitle": ""
+  },
+  {
+    "id": "place-activations",
+    "title": "Place Activations",
+    "cat": "Placemaking",
+    "tags": [
+      "place"
+    ],
+    "year": "2023–2025",
+    "role": "Collaborative initiative · Placemaking Thailand",
+    "intro": "Reimagining underused spaces as community assets.",
+    "desc": "Three neighbourhood-scale interventions: a pocket park in Chakrapatdipong, an underused space at Satrichulanak School and a community pavilion at Wat Sommanus.",
+    "approach": "The projects illustrate small-scale, place-based action across different urban conditions, from neighbourhood open space to a school courtyard and community infrastructure.",
+    "contribution": "The portfolio presents these as collective Placemaking Thailand activations. Individual design and delivery credits are not specified in the source.",
+    "impact": "Three place activations were documented by the network during 2023–2025.",
+    "metrics": [],
+    "cover": "assets/p10-03.jpg",
+    "gallery": [
+      {
+        "image": "assets/p10-05.jpg",
+        "caption": "Chakrapatdipong community"
+      },
+      {
+        "image": "assets/p10-06.jpg",
+        "caption": "Pocket park setting"
+      },
+      {
+        "image": "assets/p10-04.jpg",
+        "caption": "Satrichulanak School"
+      },
+      {
+        "image": "assets/p10-01.jpg",
+        "caption": "Wat Sommanus community"
+      },
+      {
+        "image": "assets/p10-02.jpg",
+        "caption": "Community pavilion"
+      }
+    ],
+    "source": "04, 10",
+    "subtitle": "",
+    "contain": false
+  },
+  {
+    "id": "placemaking-thailand",
+    "title": "Placemaking Thailand",
+    "cat": "Research & systems",
+    "tags": [
+      "research",
+      "place"
+    ],
+    "year": "2023–2025",
+    "role": "Co-founder · Network development",
+    "intro": "Empowering placemakers, enriching cities.",
+    "desc": "A collaborative network established in 2023 to strengthen placemaking in Thailand through resource sharing, collaboration and sustainable urban transformation.",
+    "approach": "The network works through co-creation, cultural rootedness, inclusivity and action-oriented learning. Its programmes connect practitioners, communities and institutions through festivals, place activations and knowledge exchange.",
+    "contribution": "As a co-founder, I help develop the network’s collaborative practice and programmes. Knowledge exchange includes roundtables, forums, academic lectures and Coffee Talks.",
+    "impact": "Network-wide figures reported for 2023–2025: 10 active neighbourhoods, 40+ organisational partnerships, 7 programme partners, 3 place activations and 2,800+ citizen engagements.",
+    "metrics": [
+      {
+        "value": "10",
+        "label": "Active neighbourhoods"
+      },
+      {
+        "value": "40+",
+        "label": "Organisation partnerships"
+      },
+      {
+        "value": "2,800+",
+        "label": "Citizen engagements"
+      }
+    ],
+    "cover": "assets/p06-04.jpg",
+    "gallery": [
+      {
+        "image": "assets/p02-03.jpg",
+        "caption": "Exhibition and knowledge exchange"
+      },
+      {
+        "image": "assets/p03-02.jpg",
+        "caption": "Community co-creation"
+      },
+      {
+        "image": "assets/p03-03.jpg",
+        "caption": "Hands-on workshop"
+      },
+      {
+        "image": "assets/p11-01.jpg",
+        "caption": "Roundtable series"
+      },
+      {
+        "image": "assets/p12-01.jpg",
+        "caption": "Coffee Talk with practitioners"
+      },
+      {
+        "image": "assets/p12-02.jpg",
+        "caption": "Knowledge sharing in person"
+      }
+    ],
+    "source": "02–04, 11–12",
+    "subtitle": "",
+    "contain": false
+  }
+]
